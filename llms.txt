@@ -1,0 +1,20 @@
+# Collisional Thermometer Calibration
+
+> Identify temperature through a hidden thermal qubit with unknown relaxation and excitation-transfer strength. Fixed cadence has a two-parameter output equivalence. Controlled timing yields matching minimax rates for interior and weak-transfer regimes.
+
+## Scientific routes
+
+- [Main question and results](README.md): Exact obstruction, attainable protocol and timing resources.
+- [Model and fixed-cadence equivalence](science/model.md): Ground probes, partial exchange, thermal channel, scaled transfer tensors and the explicit pair of equal-output temperatures.
+- [Interior timing law](science/timing.md): Hard cap on changed waits, relative timing contrast, virtual channel mixtures and nonadaptive energy-count estimator.
+- [Fermionic Gaussian representation](science/gaussian.md): Mode ordering, covariance and conditional excitation under arbitrary previous probe effects.
+- [Weak-transfer law](science/weak-transfer.md): Uniform weak-exchange rate for gaps up to twice the nominal wait, the normalized two-cadence inverse and the three-cadence inverse at full contrast and the adaptive converse.
+
+## Study and verification
+
+- [Watrous bridge](learning/BRIDGE.md): Channels and purification techniques used by the proofs.
+- [30 milestones](learning/MILESTONES.md): Prerequisites and a connected route through the results.
+- [Reproducible checks](verification/README.md): Deterministic checks for the exact identities and finite-sample proof ingredients.
+- [Related work](references/RELATED_WORK.md): Attribution and scope of the source comparison.
+
+The count of altered waits and the total number of probes are separate resources. The interior contrast-dependent rate and the weak-transfer rate are proved in their stated regimes. The analytic proofs establish the minimax claims, and the finite checks corroborate specific identities and simulations.
