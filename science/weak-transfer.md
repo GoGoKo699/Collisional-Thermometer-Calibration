@@ -1,8 +1,8 @@
 # The cost of calibration at weak exchange
 
-Fix nondegenerate intervals $`[p_-,p_+]\subset(0,1/2)`$ and $`[\lambda_-,\lambda_+]\subset(0,1)`$. For a known range parameter $`\epsilon>0`$, the unknown transfer probability lies in $`[\epsilon,2\epsilon]`$. The mediator starts at baseline stationarity. Each of $`N`$ probes enters in the ground state and exchanges with the mediator at the same unknown strength. The nominal wait between probes is $`\tau`$. At most $`m\le N-1`$ waits may be lengthened, each to at most $`(1+\eta)\tau`$ with $`0\le\eta\le1`$. Those choices may depend on the preceding record, with a hard cap of $`m`$ on every history. Arbitrary probe measurements and private quantum memory are available. The wait duration chosen at any step is classical.
+Fix nondegenerate intervals $`[p_-,p_+]\subset(0,1/2)`$ and $`[\lambda_-,\lambda_+]\subset(0,1)`$. For a known range parameter $`\epsilon\gt 0`$, the unknown transfer probability lies in $`[\epsilon,2\epsilon]`$. The mediator starts at baseline stationarity. Each of $`N`$ probes enters in the ground state and exchanges with the mediator at the same unknown strength. The nominal wait between probes is $`\tau`$. At most $`m\le N-1`$ waits may be lengthened, each to at most $`(1+\eta)\tau`$ with $`0\le\eta\le1`$. Those choices may depend on the preceding record, with a hard cap of $`m`$ on every history. Arbitrary probe measurements and private quantum memory are available. The wait duration chosen at any step is classical.
 
-There are constants $`c,C,\epsilon_0>0`$, depending only on the two fixed intervals, such that for $`0<\epsilon\le\epsilon_0`$, the optimal squared-error risk for estimating $`p`$ satisfies
+There are constants $`c,C,\epsilon_0\gt 0`$, depending only on the two fixed intervals, such that for $`0\lt \epsilon\le\epsilon_0`$, the optimal squared-error risk for estimating $`p`$ satisfies
 
 ```math
 \frac{c}{1+m\epsilon^3\eta^2}
@@ -14,7 +14,7 @@ There are constants $`c,C,\epsilon_0>0`$, depending only on the two fixed interv
 \frac{C}{1+m\epsilon^3\eta^2}.
 ```
 
-The same order holds for temperature or log temperature. At a known nonzero energy gap, the Gibbs occupation and those temperature coordinates have derivatives bounded above and away from zero on the fixed thermal interval. For $`\eta>0`$, the number of altered waits needed for a sufficiently small fixed RMSE is of order $`\epsilon^{-3}\eta^{-2}`$. The total wait time lies between $`(N-1)\tau`$ and $`(N-1+m\eta)\tau`$.
+The same order holds for temperature or log temperature. At a known nonzero energy gap, the Gibbs occupation and those temperature coordinates have derivatives bounded above and away from zero on the fixed thermal interval. For $`\eta\gt 0`$, the number of altered waits needed for a sufficiently small fixed RMSE is of order $`\epsilon^{-3}\eta^{-2}`$. The total wait time lies between $`(N-1)\tau`$ and $`(N-1+m\eta)\tau`$.
 
 ## Attainment with two wait durations
 
@@ -103,7 +103,7 @@ p(\lambda)=\frac{a}{s(\lambda)(1-\lambda)}
 =\frac{a\lambda}{(\lambda-R)(1-\lambda)} .
 ```
 
-Take retention values $`\lambda^{\pm}=\lambda_0\pm\epsilon\delta`$ for $`0<\delta\le\delta_0`$. One may choose $`\delta_0,\epsilon_0`$ depending only on the fixed intervals so that the two parameter points stay in the prescribed ranges. Indeed $`\lambda-R=\epsilon(3\lambda_0/2\pm\delta)`$ at the two ends of the segment, so $`s(\lambda)`$ lies in $`[\epsilon,2\epsilon]`$ throughout for small enough $`\delta_0`$ and $`\epsilon_0`$. The logarithmic derivative
+Take retention values $`\lambda^{\pm}=\lambda_0\pm\epsilon\delta`$ for $`0\lt \delta\le\delta_0`$. One may choose $`\delta_0,\epsilon_0`$ depending only on the fixed intervals so that the two parameter points stay in the prescribed ranges. Indeed $`\lambda-R=\epsilon(3\lambda_0/2\pm\delta)`$ at the two ends of the segment, so $`s(\lambda)`$ lies in $`[\epsilon,2\epsilon]`$ throughout for small enough $`\delta_0`$ and $`\epsilon_0`$. The logarithmic derivative
 
 ```math
 \frac{p'(\lambda)}{p(\lambda)}
@@ -140,8 +140,8 @@ For a selected wait let $`u_\pm=p_r^{*,\pm}`$, $`\ell_\pm=\lambda_r^{*,\pm}`$, $
 
 ```math
 V_+^\dagger V_-=
-\sqrt{(1-u_+)(1-u_-)}\operatorname{diag}(1,b)
-+\sqrt{u_+u_-}\operatorname{diag}(b,1).
+\sqrt{(1-u_+)(1-u_-)}\mathrm{diag}(1,b)
++\sqrt{u_+u_-}\mathrm{diag}(b,1).
 ```
 
 For $`D=I-V_+^\dagger V_-`$, the entries are nonnegative. By the bounds on $`u_\pm,\ell_\pm`$,
@@ -165,7 +165,7 @@ Purify the common tester operations and retain the classical histories as branch
 The branch weights are the probabilities of those histories under the respective virtual experiment. Summed across all active histories and times, these probabilities give the expected number of altered waits, at most $`m`$ for each hypothesis. Every common instrument preserves the sum of overlaps after adding the new branches. For continuous records, work with branch vector densities under a common reference measure and replace the sums by integrals. An instrument's isometric dilation preserves the corresponding integrated overlap. Telescoping gives
 
 ```math
-1-\operatorname{Re}\sum_h\langle\psi_{+,h}^{\mathrm{fin}}|\psi_{-,h}^{\mathrm{fin}}\rangle
+1-\mathrm{Re}\sum_h\langle\psi_{+,h}^{\mathrm{fin}}|\psi_{-,h}^{\mathrm{fin}}\rangle
 \le C m\epsilon^3\delta^2\eta^2
 ```
 

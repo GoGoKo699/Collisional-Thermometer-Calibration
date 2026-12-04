@@ -19,7 +19,7 @@ s=1-R/\lambda,
 \qquad p=\frac{a}{(1-R/\lambda)(1-\lambda)}.
 ```
 
-The derivative of $`p`$ with respect to $`\lambda`$ is $`-1/2`$ at the center, so the population separation is at least a constant times $`\delta`$ for all sufficiently small $`\delta>0`$. For any allowed ratio $`r`$,
+The derivative of $`p`$ with respect to $`\lambda`$ is $`-1/2`$ at the center, so the population separation is at least a constant times $`\delta`$ for all sufficiently small $`\delta\gt 0`$. For any allowed ratio $`r`$,
 
 ```math
 a_r=a f_r(\lambda),\qquad R_r=R\lambda^{r-1},\qquad
@@ -28,9 +28,9 @@ f_r(\lambda)=\frac{1-\lambda^r}{1-\lambda}.
 
 Use a virtual mediator with the same fixed exchange strength $`s_0=1/3`$ in both hypotheses. Its bath after ratio $`r`$ has excited-population offset $`x'_r=a_r/s_0`$ and survival $`\ell'_r=R_r/(1-s_0)`$, with coherence multiplier $`\sqrt{\ell'_r}`$. Its initial excited population is $`a/[s_0(1-R)]`$. The [controlled transfer identity](model.md#transfer-identity) shows exact agreement with the physical protocol. This includes conditional outputs after instruments on past probes.
 
-At $`\lambda=1/2`$ the virtual bath coincides with the physical bath. For $`r\in[1,2]`$, it lies in a uniformly interior set with $`0<\ell'_r<1`$ and $`0<x'_r<1-\ell'_r`$. Indeed, the two singleton eigenvalues of the unnormalized Choi matrix are $`x'_r`$ and $`1-\ell'_r-x'_r`$, and its remaining block has positive diagonal and determinant $`x'_r(1-\ell'_r-x'_r)`$. By continuity and compactness the virtual Choi matrices remain bounded below by a fixed positive multiple of the identity for $`\lambda`$ sufficiently near $`1/2`$, uniformly in $`r\in[1,2]`$.
+At $`\lambda=1/2`$ the virtual bath coincides with the physical bath. For $`r\in[1,2]`$, it lies in a uniformly interior set with $`0\lt \ell'_r\lt 1`$ and $`0\lt x'_r\lt 1-\ell'_r`$. Indeed, the two singleton eigenvalues of the unnormalized Choi matrix are $`x'_r`$ and $`1-\ell'_r-x'_r`$, and its remaining block has positive diagonal and determinant $`x'_r(1-\ell'_r-x'_r)`$. By continuity and compactness the virtual Choi matrices remain bounded below by a fixed positive multiple of the identity for $`\lambda`$ sufficiently near $`1/2`$, uniformly in $`r\in[1,2]`$.
 
-For $`r=1`$, the bath is exactly common to both hypotheses. Moreover, the $`\lambda`$ derivative of the virtual Choi matrix vanishes at $`r=1`$ and is smooth in $`r,\lambda`$ on the chosen compact set. Thus the two matrices $`J_{r,+},J_{r,-}`$ differ by $`O(\delta(r-1))`$ in operator norm. Write $`\bar J_r=(J_{r,+}+J_{r,-})/2`$ and $`D_r=(J_{r,+}-J_{r,-})/2`$. For $`\eta>0`$ choose $`b=C\delta\eta`$, with $`C`$ a sufficiently large fixed constant. Then $`J_r^{(0,1)}=\bar J_r\mp D_r/(2b)`$ are Choi matrices of channels. The perturbation preserves the trace-preserving constraint and its norm is smaller than the uniform positivity margin. Choose $`\delta`$ sufficiently small that $`b\le1/4`$. The mixtures with bit-one probabilities $`1/2\pm b`$ are exactly $`J_{r,\pm}`$.
+For $`r=1`$, the bath is exactly common to both hypotheses. Moreover, the $`\lambda`$ derivative of the virtual Choi matrix vanishes at $`r=1`$ and is smooth in $`r,\lambda`$ on the chosen compact set. Thus the two matrices $`J_{r,+},J_{r,-}`$ differ by $`O(\delta(r-1))`$ in operator norm. Write $`\bar J_r=(J_{r,+}+J_{r,-})/2`$ and $`D_r=(J_{r,+}-J_{r,-})/2`$. For $`\eta\gt 0`$ choose $`b=C\delta\eta`$, with $`C`$ a sufficiently large fixed constant. Then $`J_r^{(0,1)}=\bar J_r\mp D_r/(2b)`$ are Choi matrices of channels. The perturbation preserves the trace-preserving constraint and its norm is smaller than the uniform positivity margin. Choose $`\delta`$ sufficiently small that $`b\le1/4`$. The mixtures with bit-one probabilities $`1/2\pm b`$ are exactly $`J_{r,\pm}`$.
 
 The two hypotheses can now be simulated by the same quantum processor supplied with $`m`$ independent classical program bits, biased by $`+b`$ or $`-b`$. It reads the next bit only when a modified wait is requested and applies the corresponding common channel at the requested $`r`$. The baseline bath and the initial virtual mediator are common. The bit for a wait is fresh even after conditioning on the previous history. Unused bits are discarded. The complete recorded output of any fixed adaptive protocol is therefore a channel of the bit string. Data processing and Pinsker's inequality bound the final measurement's total variation distance by
 
@@ -40,7 +40,7 @@ The two hypotheses can now be simulated by the same quantum processor supplied w
 =O(\sqrt m\,\delta\eta).
 ```
 
-Set $`\delta=c(1+m\eta^2)^{-1/2}`$ for a sufficiently small fixed $`c>0`$. The two final laws then have variation distance bounded away from one. The two-point testing bound for squared loss gives root-mean-square error at least a constant times the temperature separation. If $`m=0`$ or $`\eta=0`$, the exactly equivalent fixed-cadence outputs give the same constant-order lower bound directly.
+Set $`\delta=c(1+m\eta^2)^{-1/2}`$ for a sufficiently small fixed $`c\gt 0`$. The two final laws then have variation distance bounded away from one. The two-point testing bound for squared loss gives root-mean-square error at least a constant times the temperature separation. If $`m=0`$ or $`\eta=0`$, the exactly equivalent fixed-cadence outputs give the same constant-order lower bound directly.
 
 ## Attainment with two fixed segments
 
@@ -74,6 +74,6 @@ and the reciprocal denominator of $`\nu`$ is nondecreasing in $`\lambda`$. The d
 \le \frac{C_1}{\eta^2}\left(\frac1K+\frac1N\right).
 ```
 
-The ranges can be chosen so that $`\lambda>R`$ throughout. Recover $`p=a/[(1-R/\lambda)(1-\lambda)]`$ using the estimates and clip the recovered $`p`$ to the physical temperature interval. This last map is Lipschitz on the chosen ranges. When $`K\eta^2`$ is bounded, a constant estimator on the compact parameter set suffices. For all other cases $`K`$ is comparable to $`m`$, giving the claimed uniform upper bound. At $`r=2`$, the untruncated inversion simplifies to $`\lambda=(\nu-a)/(\nu R+a)`$.
+The ranges can be chosen so that $`\lambda\gt R`$ throughout. Recover $`p=a/[(1-R/\lambda)(1-\lambda)]`$ using the estimates and clip the recovered $`p`$ to the physical temperature interval. This last map is Lipschitz on the chosen ranges. When $`K\eta^2`$ is bounded, a constant estimator on the compact parameter set suffices. For all other cases $`K`$ is comparable to $`m`$, giving the claimed uniform upper bound. At $`r=2`$, the untruncated inversion simplifies to $`\lambda=(\nu-a)/(\nu R+a)`$.
 
 The schedule uses ordinary energy readout and no feedback. The matching lower bound applies even when the intervention times and readout are chosen adaptively.

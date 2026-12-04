@@ -2,7 +2,7 @@
 
 ## Access and parameters
 
-A qubit mediator $`S`$ and each fresh qubit probe have known common energy gap $`\omega>0`$. Each probe enters in $`|0\rangle`$. A resonant exchange pulse of unknown, stable transfer probability $`s\in(0,1)`$ sends
+A qubit mediator $`S`$ and each fresh qubit probe have known common energy gap $`\omega\gt 0`$. Each probe enters in $`|0\rangle`$. A resonant exchange pulse of unknown, stable transfer probability $`s\in(0,1)`$ sends
 
 ```math
 |0,0\rangle\longmapsto |0,0\rangle,
@@ -10,11 +10,11 @@ A qubit mediator $`S`$ and each fresh qubit probe have known common energy gap $
 |1,0\rangle\longmapsto \sqrt{1-s}|1,0\rangle-i\sqrt{s}|0,1\rangle .
 ```
 
-The mediator is the first tensor factor. Between pulses, the mediator alone relaxes toward excited population $`p\in(0,1/2)`$ at unknown rate $`\Gamma>0`$. A wait of duration $`r\tau`$, with known nominal duration $`\tau>0`$, has survival factor $`\lambda^r`$ for $`\lambda=e^{-\Gamma\tau}`$. For any mediator operator $`X`$, the bath map $`\mathcal B_r`$ obeys
+The mediator is the first tensor factor. Between pulses, the mediator alone relaxes toward excited population $`p\in(0,1/2)`$ at unknown rate $`\Gamma\gt 0`$. A wait of duration $`r\tau`$, with known nominal duration $`\tau\gt 0`$, has survival factor $`\lambda^r`$ for $`\lambda=e^{-\Gamma\tau}`$. For any mediator operator $`X`$, the bath map $`\mathcal B_r`$ obeys
 
 ```math
-\operatorname{Tr}(\mathcal B_r X)=\operatorname{Tr}X,\qquad
-(\mathcal B_r X)_{11}=\lambda^r X_{11}+p(1-\lambda^r)\operatorname{Tr}X,\qquad
+\mathrm{Tr}(\mathcal B_r X)=\mathrm{Tr}X,\qquad
+(\mathcal B_r X)_{11}=\lambda^r X_{11}+p(1-\lambda^r)\mathrm{Tr}X,\qquad
 (\mathcal B_r X)_{01}=\lambda^{r/2}X_{01}.
 ```
 
@@ -32,7 +32,7 @@ K_0=|0\rangle\langle0|+\sqrt{1-s}|1\rangle\langle1|,
 Use the invertible linear coordinates
 
 ```math
-(t,E,U,V)=(\operatorname{Tr}X,s X_{11},\sqrt{s}X_{01},\sqrt{s}X_{10}).
+(t,E,U,V)=(\mathrm{Tr}X,s X_{11},\sqrt{s}X_{01},\sqrt{s}X_{10}).
 ```
 
 These formulas apply to every complex operator $`X`$. Direct substitution gives the four maps
