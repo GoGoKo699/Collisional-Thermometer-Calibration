@@ -13,7 +13,7 @@ These two numbers are identifiable from the mean and adjacent coincidences of en
 | Timing control | Parameter regime | Optimal worst-case squared error for $`p`$ |
 | --- | --- | --- |
 | At most $`m`$ waits lengthened by a fraction up to $`\eta`$ | Fixed neighborhood of an interior operating point | $`\Theta\big((1+m\eta^2)^{-1}\big)`$ |
-| At most $`m`$ waits lengthened by a fraction up to $`\eta`$ | Weak transfer $`s\in[\varepsilon,2\varepsilon]`$ and fixed interior bath parameters | $`\Theta\big((1+m\varepsilon^3\eta^2)^{-1}\big)`$ |
+| At most $`m`$ waits lengthened by a fraction up to $`\eta`$ | Weak transfer $`s\in[\epsilon,2\epsilon]`$ and fixed interior bath parameters | $`\Theta\big((1+m\epsilon^3\eta^2)^{-1}\big)`$ |
 
 Both lower bounds cover arbitrary collective probe readout and causal timing choices from the receiver's classical record. Fixed schedules with energy measurements on individual probes attain the respective rates. At fixed known gap these squared-error rates also apply to temperature on the corresponding compact ranges.
 
